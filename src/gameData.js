@@ -1,6 +1,6 @@
-// AUTO-GENERATED — do not edit manually. Refreshed: 2026-12-21T14:40:56.306Z
-export const LAST_UPDATED     = "Mon, 21 Dec 2026 14:40:56";
-export const LAST_UPDATED_ISO = "2026-12-21T14:40:56.306Z";
+// AUTO-GENERATED — do not edit manually. Refreshed: 2026-12-22T13:43:46.500Z
+export const LAST_UPDATED     = "Tue, 22 Dec 2026 13:43:46";
+export const LAST_UPDATED_ISO = "2026-12-22T13:43:46.500Z";
 export const GAME_STATS = {"wm":{"activeIssues":0,"readyForQA":0},"sol":{"activeIssues":0,"readyForQA":0}};
 export const UNASSIGNED_HIGH_BUGS = [];
 export const SOL_ACTIVE  = [];
